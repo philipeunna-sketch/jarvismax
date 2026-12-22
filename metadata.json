@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS — Assistente Pessoal de IA",
+  "description": "Assistente pessoal futurista com conversação por voz em tempo real, chat persistente, visualização neural em partículas e integração Gemini e NVIDIA NIM.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
